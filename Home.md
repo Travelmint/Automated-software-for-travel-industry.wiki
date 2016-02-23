@@ -1,4 +1,4 @@
-Welcome to the Automated-software-for-travel-industry!
+ [Welcome to the Automated-software-for-travel-industry!](http://www.ttravelmint.com)
 
    “Necessity is the mother of all invention” ----- quoted by Albert Einstein.
 
@@ -22,7 +22,7 @@ In various case studies, different key issues came under recognition such as
 After being many explorations, some IT companies developed a small system that could fulfill a little bit expectation of tourism industry.
 
 In order to overcome the key issues and fulfill the requirements of tourism industry, we took a step ahead. 
-After a lean thinking and evaluation, TravelMint software was developed to meet the expectation of travel industry that does not only solve the key issues but also acquire the goal that travel industry had.
+After a lean thinking and evaluation, [TravelMint software](http://www.ttravelmint.com) was developed to meet the expectation of travel industry that does not only solve the key issues but also acquire the goal that travel industry had.
 
 Features of TravelMint software
 
