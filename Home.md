@@ -1,4 +1,4 @@
-Welcome to the Automated-software-for-travel-industry wiki!
+Welcome to the Automated-software-for-travel-industry!
 
    “Necessity is the mother of all invention” ----- quoted by Albert Einstein.
 
